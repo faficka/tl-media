@@ -1014,5 +1014,160 @@
     }
    }
   }
+ },
+ {
+  "due": "2026-12-03T17:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-03 18:00 Prague carousel iloveyou1",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-03T17:00:00.000Z",
+   "text": "Comment your sign + how your person says it 👇 Send this to the one who never says it out loud. Part 2 tomorrow 🔔\n\n#zodiacsigns #astrology #lovelanguage #astrologytiktok #relationships",
+   "assets": [
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_iloveyou1_01.jpg"
+     }
+    },
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_iloveyou1_02.jpg"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-04T17:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-04 18:00 Prague carousel iloveyou2",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-04T17:00:00.000Z",
+   "text": "Part 2 💜 Comment your sign + how your person says it. Save this for the day you doubt them.\n\n#zodiacsigns #astrology #lovelanguage #astrologytiktok #relationships",
+   "assets": [
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_iloveyou2_01.jpg"
+     }
+    },
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_iloveyou2_02.jpg"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-06T17:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-06 18:00 Prague carousel dating",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-06T17:00:00.000Z",
+   "text": "Comment the sign that did this to you 👇 Send this to the one you're dating. Good luck.\n\n#zodiacsigns #dating #astrology #astrologytiktok #relationships",
+   "assets": [
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_dating_01.jpg"
+     }
+    },
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_dating_02.jpg"
+     }
+    },
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_dating_03.jpg"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-10T17:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-10 18:00 Prague carousel leave2026",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-10T17:00:00.000Z",
+   "text": "Comment DONE if you're leaving it in 2026 🚪 Send this to the friend who needs it before midnight.\n\n#zodiacsigns #2027 #newyear #astrology #astrologytiktok",
+   "assets": [
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_leave2026_01.jpg"
+     }
+    },
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_leave2026_02.jpg"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-12T17:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-12 18:00 Prague carousel textex",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-12T17:00:00.000Z",
+   "text": "Be honest: where are you on this list? 📱 Send this to the friend who needs their phone taken away on the 24th.\n\n#zodiacsigns #christmas #ex #astrology #astrologytiktok",
+   "assets": [
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_textex_01.jpg"
+     }
+    },
+    {
+     "image": {
+      "url": "https://faficka.github.io/tl-media/c/dec26_textex_02.jpg"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   }
+  }
  }
 ]

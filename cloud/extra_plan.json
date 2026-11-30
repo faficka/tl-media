@@ -2938,19 +2938,63 @@
   }
  },
  {
-  "due": "2026-12-02T17:00:00.000Z",
+  "due": "2026-12-02T01:00:00.000Z",
   "service": "tiktok",
-  "label": "2026-12-02 18:00 Prague tiktok carousel video love27_03_scorpio",
+  "label": "dec26 2026-12-02 02:00 Prague tiktok truth scorpio",
   "post": {
    "schedulingType": "automatic",
    "mode": "customScheduled",
    "needsApproval": false,
-   "dueAt": "2026-12-02T17:00:00.000Z",
-   "text": "Scorpio, comment YES to claim this love in 2027 ❤️\n\nVenus opens and closes your year, and Mars hits your sign in September. Your most intense love season in years. Your 2027 love card is the Ace of Cups: your heart, open again.\n\nSave this and send it to the Scorpio who needs it 👇\n\nPart 3/12 of Love in 2027. Pisces drops tomorrow. Follow so you don't miss your sign 🔔\n\n#scorpio2027 #scorpiolove #2027horoscope #lovehoroscope #astrology",
+   "dueAt": "2026-12-02T01:00:00.000Z",
+   "text": "Scorpio, comment YES if someone's already watching. Send this to the Scorpio who needs to hear it.\n\n#scorpio #astrology #zodiacsigns #december #lovehoroscope",
    "assets": [
     {
      "video": {
-      "url": "https://faficka.github.io/tl-media/v/cv_love27_03_scorpio_yes.mp4"
+      "url": "https://faficka.github.io/tl-media/v/truth_scorpio.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-02T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-02 02:00 Prague instagram truth scorpio",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-02T01:00:00.000Z",
+   "text": "Scorpio, comment YES if someone's already watching. Send this to the Scorpio who needs to hear it.\n\n#scorpio #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_scorpio.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-02T21:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-02 22:00 Prague tiktok event dates",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-02T21:00:00.000Z",
+   "text": "Save this for December 23 📌 Send it to the friend still waiting for a text.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_dates.mp4"
      }
     }
    ]
@@ -2958,97 +3002,687 @@
  },
  {
   "due": "2026-12-02T21:00:00.000Z",
-  "service": "tiktok",
-  "label": "2026-12-02 22:00 Prague tiktok lofi2 22h redflag",
+  "service": "instagram",
+  "label": "dec26 2026-12-02 22:00 Prague instagram event dates",
   "post": {
    "schedulingType": "automatic",
    "mode": "customScheduled",
    "needsApproval": false,
    "dueAt": "2026-12-02T21:00:00.000Z",
-   "text": "Comment the red flag you fell for anyway 🚩\n\nSave this before your next first date. Follow for brutally honest love readings 🔔\n\n#zodiacsigns #redflags #dating #astrology #astrologytiktok",
+   "text": "Save this for December 23 📌 Send it to the friend still waiting for a text.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
    "assets": [
     {
      "video": {
-      "url": "https://faficka.github.io/tl-media/v/cv_lofi_redflag.mp4"
+      "url": "https://faficka.github.io/tl-media/v/event_dates.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-03T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-03 02:00 Prague tiktok truth taurus",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-03T01:00:00.000Z",
+   "text": "Taurus, comment YES if you're done with maybe. Send this to the Taurus who deserves a yes.\n\n#taurus #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_taurus.mp4"
      }
     }
    ]
   }
  },
  {
-  "due": "2026-12-03T17:00:00.000Z",
-  "service": "tiktok",
-  "label": "2026-12-03 18:00 Prague tiktok carousel video love27_07_gemini",
+  "due": "2026-12-03T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-03 02:00 Prague instagram truth taurus",
   "post": {
    "schedulingType": "automatic",
    "mode": "customScheduled",
    "needsApproval": false,
-   "dueAt": "2026-12-03T17:00:00.000Z",
-   "text": "Gemini, comment YES to claim this love in 2027 ❤️\n\nUranus sits in your sign all year and November puts Venus and Mars in your house of partners. Expect the unexpected, then expect someone real. Your 2027 love card is the Page of Cups: a message that changes everything.\n\nSave this and send it to the Gemini who needs it 👇\n\nPart 7/12 of Love in 2027. Cancer drops tomorrow. Follow so you don't miss your sign 🔔\n\n#gemini2027 #geminilove #2027horoscope #lovehoroscope #astrology",
+   "dueAt": "2026-12-03T01:00:00.000Z",
+   "text": "Taurus, comment YES if you're done with maybe. Send this to the Taurus who deserves a yes.\n\n#taurus #astrology #zodiacsigns #december #lovehoroscope",
    "assets": [
     {
      "video": {
-      "url": "https://faficka.github.io/tl-media/v/cv_love27_07_gemini_yes.mp4"
+      "url": "https://faficka.github.io/tl-media/v/truth_taurus.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-03T21:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-03 22:00 Prague tiktok event venus",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-03T21:00:00.000Z",
+   "text": "Is your sign on the list? Comment the exact text you'll get 👀 Save this for January 7.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_venus.mp4"
      }
     }
    ]
   }
  },
  {
-  "due": "2026-12-04T17:00:00.000Z",
-  "service": "tiktok",
-  "label": "2026-12-04 18:00 Prague tiktok carousel video love27_08_cancer",
+  "due": "2026-12-03T21:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-03 22:00 Prague instagram event venus",
   "post": {
    "schedulingType": "automatic",
    "mode": "customScheduled",
    "needsApproval": false,
-   "dueAt": "2026-12-04T17:00:00.000Z",
-   "text": "Cancer, comment YES to claim this love in 2027 ❤️\n\nVenus is in your sign right on your birthday and a July eclipse hits your house of partners. You stop accepting less than you give. Your 2027 love card is the Queen of Cups: love that finally feels safe.\n\nSave this and send it to the Cancer who needs it 👇\n\nPart 8/12 of Love in 2027. Leo drops tomorrow. Follow so you don't miss your sign 🔔\n\n#cancer2027 #cancerlove #2027horoscope #lovehoroscope #astrology",
+   "dueAt": "2026-12-03T21:00:00.000Z",
+   "text": "Is your sign on the list? Comment the exact text you'll get 👀 Save this for January 7.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
    "assets": [
     {
      "video": {
-      "url": "https://faficka.github.io/tl-media/v/cv_love27_08_cancer_yes.mp4"
+      "url": "https://faficka.github.io/tl-media/v/event_venus.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-04T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-04 02:00 Prague tiktok truth aries",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-04T01:00:00.000Z",
+   "text": "Aries, comment DONE if you're closing that door. Send this to the Aries who keeps the door open.\n\n#aries #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_aries.mp4"
      }
     }
    ]
   }
  },
  {
-  "due": "2026-12-05T17:00:00.000Z",
-  "service": "tiktok",
-  "label": "2026-12-05 18:00 Prague tiktok carousel video love27_09_leo",
+  "due": "2026-12-04T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-04 02:00 Prague instagram truth aries",
   "post": {
    "schedulingType": "automatic",
    "mode": "customScheduled",
    "needsApproval": false,
-   "dueAt": "2026-12-05T17:00:00.000Z",
-   "text": "Leo, comment YES to claim this love in 2027 ❤️\n\nJupiter in your sign until July and a total solar eclipse in Leo on August 2. No sign gets a bigger year. Your 2027 love card is The Sun: a love that doesn't hide you.\n\nSave this and send it to the Leo who needs it 👇\n\nPart 9/12 of Love in 2027. Virgo drops tomorrow. Follow so you don't miss your sign 🔔\n\n#leo2027 #leolove #2027horoscope #lovehoroscope #astrology",
+   "dueAt": "2026-12-04T01:00:00.000Z",
+   "text": "Aries, comment DONE if you're closing that door. Send this to the Aries who keeps the door open.\n\n#aries #astrology #zodiacsigns #december #lovehoroscope",
    "assets": [
     {
      "video": {
-      "url": "https://faficka.github.io/tl-media/v/cv_love27_09_leo_yes.mp4"
+      "url": "https://faficka.github.io/tl-media/v/truth_aries.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-05T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-05 02:00 Prague tiktok truth gemini",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-05T01:00:00.000Z",
+   "text": "Gemini, comment ME if this is you. Send this to the Gemini who keeps everyone guessing.\n\n#gemini #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_gemini.mp4"
      }
     }
    ]
   }
  },
  {
-  "due": "2026-12-06T17:00:00.000Z",
-  "service": "tiktok",
-  "label": "2026-12-06 18:00 Prague tiktok carousel video love27_10_virgo",
+  "due": "2026-12-05T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-05 02:00 Prague instagram truth gemini",
   "post": {
    "schedulingType": "automatic",
    "mode": "customScheduled",
    "needsApproval": false,
-   "dueAt": "2026-12-06T17:00:00.000Z",
-   "text": "Virgo, comment YES to claim this love in 2027 ❤️\n\nOn July 26 Jupiter enters your sign for the first time in twelve years. 2027 is your reset year in love. Your 2027 love card is the Nine of Cups: the wish you were scared to make, granted.\n\nSave this and send it to the Virgo who needs it 👇\n\nPart 10/12 of Love in 2027. Libra drops tomorrow. Follow so you don't miss your sign 🔔\n\n#virgo2027 #virgolove #2027horoscope #lovehoroscope #astrology",
+   "dueAt": "2026-12-05T01:00:00.000Z",
+   "text": "Gemini, comment ME if this is you. Send this to the Gemini who keeps everyone guessing.\n\n#gemini #astrology #zodiacsigns #december #lovehoroscope",
    "assets": [
     {
      "video": {
-      "url": "https://faficka.github.io/tl-media/v/cv_love27_10_virgo_yes.mp4"
+      "url": "https://faficka.github.io/tl-media/v/truth_gemini.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-06T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-06 02:00 Prague tiktok truth sagittarius",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-06T01:00:00.000Z",
+   "text": "Sagittarius, comment YES if you're done with almost. Save this for December 8.\n\n#sagittarius #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_sagittarius.mp4"
      }
     }
    ]
+  }
+ },
+ {
+  "due": "2026-12-06T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-06 02:00 Prague instagram truth sagittarius",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-06T01:00:00.000Z",
+   "text": "Sagittarius, comment YES if you're done with almost. Save this for December 8.\n\n#sagittarius #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_sagittarius.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-07T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-07 02:00 Prague tiktok truth virgo",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-07T01:00:00.000Z",
+   "text": "Virgo, comment TRUE if you're done fixing people. Send this to the Virgo who carries everyone.\n\n#virgo #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_virgo.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-07T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-07 02:00 Prague instagram truth virgo",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-07T01:00:00.000Z",
+   "text": "Virgo, comment TRUE if you're done fixing people. Send this to the Virgo who carries everyone.\n\n#virgo #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_virgo.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-07T21:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-07 22:00 Prague tiktok event newmoon",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-07T21:00:00.000Z",
+   "text": "Save this for tomorrow 🌑 Send it to the friend who needs to stop texting first.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_newmoon.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-07T21:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-07 22:00 Prague instagram event newmoon",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-07T21:00:00.000Z",
+   "text": "Save this for tomorrow 🌑 Send it to the friend who needs to stop texting first.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_newmoon.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-08T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-08 02:00 Prague tiktok truth libra",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-08T01:00:00.000Z",
+   "text": "Libra, comment OUT if you're done keeping the peace. Send this to the Libra who keeps settling.\n\n#libra #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_libra.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-08T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-08 02:00 Prague instagram truth libra",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-08T01:00:00.000Z",
+   "text": "Libra, comment OUT if you're done keeping the peace. Send this to the Libra who keeps settling.\n\n#libra #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_libra.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-09T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-09 02:00 Prague tiktok truth leo",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-09T01:00:00.000Z",
+   "text": "Leo, comment YES if they're already back. Send this to the Leo who needs to hear it.\n\n#leo #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_leo.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-09T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-09 02:00 Prague instagram truth leo",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-09T01:00:00.000Z",
+   "text": "Leo, comment YES if they're already back. Send this to the Leo who needs to hear it.\n\n#leo #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_leo.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-09T21:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-09 22:00 Prague tiktok event games",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-09T21:00:00.000Z",
+   "text": "Comment your sign 👇 Save this for December 10.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_games.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-09T21:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-09 22:00 Prague instagram event games",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-09T21:00:00.000Z",
+   "text": "Comment your sign 👇 Save this for December 10.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_games.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-10T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-10 02:00 Prague tiktok truth cancer",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-10T01:00:00.000Z",
+   "text": "Cancer, comment STAYED if you already know. Save this for December 23.\n\n#cancer #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_cancer.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-10T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-10 02:00 Prague instagram truth cancer",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-10T01:00:00.000Z",
+   "text": "Cancer, comment STAYED if you already know. Save this for December 23.\n\n#cancer #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_cancer.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-11T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-11 02:00 Prague tiktok truth capricorn",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-11T01:00:00.000Z",
+   "text": "Capricorn, comment REAL if you're done with almost. Send this to the Capricorn who deserves an answer.\n\n#capricorn #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_capricorn.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-11T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-11 02:00 Prague instagram truth capricorn",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-11T01:00:00.000Z",
+   "text": "Capricorn, comment REAL if you're done with almost. Send this to the Capricorn who deserves an answer.\n\n#capricorn #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_capricorn.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-11T21:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-11 22:00 Prague tiktok event firstmove",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-11T21:00:00.000Z",
+   "text": "Save this for December 12 💌 Send it to the friend who never goes first.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_firstmove.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-11T21:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-11 22:00 Prague instagram event firstmove",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-11T21:00:00.000Z",
+   "text": "Save this for December 12 💌 Send it to the friend who never goes first.\n\n#astrology #zodiacsigns #december #lovehoroscope #astrologytiktok",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/event_firstmove.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-12T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-12 02:00 Prague tiktok truth aquarius",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-12T01:00:00.000Z",
+   "text": "Aquarius, comment FEAR if this hit. Send this to the Aquarius who says they don't care.\n\n#aquarius #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_aquarius.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-12T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-12 02:00 Prague instagram truth aquarius",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-12T01:00:00.000Z",
+   "text": "Aquarius, comment FEAR if this hit. Send this to the Aquarius who says they don't care.\n\n#aquarius #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_aquarius.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
+  }
+ },
+ {
+  "due": "2026-12-13T01:00:00.000Z",
+  "service": "tiktok",
+  "label": "dec26 2026-12-13 02:00 Prague tiktok truth pisces",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-13T01:00:00.000Z",
+   "text": "Pisces, comment REAL if you're done with potential. Send this to the Pisces who needs it.\n\n#pisces #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_pisces.mp4"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "due": "2026-12-13T01:00:00.000Z",
+  "service": "instagram",
+  "label": "dec26 2026-12-13 02:00 Prague instagram truth pisces",
+  "post": {
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "needsApproval": false,
+   "dueAt": "2026-12-13T01:00:00.000Z",
+   "text": "Pisces, comment REAL if you're done with potential. Send this to the Pisces who needs it.\n\n#pisces #astrology #zodiacsigns #december #lovehoroscope",
+   "assets": [
+    {
+     "video": {
+      "url": "https://faficka.github.io/tl-media/v/truth_pisces.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   }
   }
  }
 ]
