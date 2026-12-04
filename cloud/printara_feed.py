@@ -192,8 +192,11 @@ if len(rows) < MIN_ROWS:
     raise SystemExit(f"only {len(rows)} rows (< {MIN_ROWS}), keeping the old feed")
 head = ["id","title","description","link","image_link","additional_image_link","price","availability","condition","brand","identifier_exists","google_product_category","custom_label_0","custom_label_1","shipping","adult","product_type","product_highlight","video_link"]
 # 24.11.2026 (owner OK): one feed per channel, each link tagged with UTM so GA4 shows which shopping channel brings visitors.
+# 04.12.2026: UTM REMOVED. printara.co/robots.txt has "Disallow: /*?utm_*" for every crawler, so Google could not
+# check the landing pages ("Unable to check product pages", 476 of 555 Not approved). Plain links only; Google
+# attribution comes from Merchant Center auto-tagging (srsltid) + the GA4 link. Re-add UTM only if robots.txt allows it.
 def utm(u, source):
-    return u + ("&" if "?" in u else "?") + f"utm_source={source}&utm_medium=shopping_feed&utm_campaign=printara_marketplace"
+    return u
 def write(name, hdr, data):
     with open(os.path.join(OUT, name), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, delimiter="\t"); w.writerow(hdr); w.writerows(data)
